@@ -1,0 +1,19 @@
+[project]
+name = "contextvault"
+version = "0.1.0"
+description = "Local handoff and compaction recovery layer for Claude Code and Codex"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "ContextVault contributors" }
+]
+keywords = ["codex", "claude", "agents", "memory", "handoff", "context"]
+
+[project.urls]
+Homepage = "https://github.com/elninozhong/contextvault"
+Repository = "https://github.com/elninozhong/contextvault"
+Issues = "https://github.com/elninozhong/contextvault/issues"
+
+[tool.setuptools]
+py-modules = []
